@@ -1004,14 +1004,12 @@ button {
   background: radial-gradient(circle at top, rgba(0, 200, 83, 0.3), rgba(15, 23, 42, 0.98));
 }
 
-.map-overlay {
+.map-placeholder iframe {
   position: absolute;
   inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 0.8rem;
-  color: var(--color-muted);
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 .contact-form-wrap {
